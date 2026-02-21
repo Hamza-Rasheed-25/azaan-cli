@@ -1,0 +1,35 @@
+{
+  "name": "azaan-cli",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "azaan": "./bin/azaan.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "azaan",
+    "prayer",
+    "islam",
+    "muslim",
+    "salah",
+    "namaz",
+    "adhan",
+    "cli"
+  ],
+  "author": "Hamza Rasheed",
+  "license": "ISC",
+  "description": "A lightweight, beautiful, and interactive CLI to check Azaan times anywhere in the world.",
+  "dependencies": {
+    "@clack/prompts": "^1.0.1",
+    "axios": "^1.13.5",
+    "chalk": "^5.6.2",
+    "cli-table3": "^0.6.5",
+    "commander": "^14.0.3",
+    "conf": "^15.1.0",
+    "date-fns": "^4.1.0",
+    "node-notifier": "^10.0.1"
+  }
+}
